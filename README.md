@@ -27,3 +27,8 @@ Project 7 Chapter 16: Natural Language Processing<br> Explored Natural Language 
 Conclusion<br>
 
 This course has strengthened my understanding of Artificial Intelligence and its growing importance in business and technology. The hands-on projects helped me develop practical machine learning skills and understand how AI can solve problems across different industries. I plan to continue building my knowledge and applying these skills in my personal and professional life while keeping ethical responsibility and human values at the center of technology.<br>
+
+Link to the Project Notebooks:<br> 
+
+    [Link to Project on Google](https://drive.google.com/drive/folders/1y_kKOyn5EiPEFqFZZRXTyevBSVDrvkWT?usp=sharing)
+
